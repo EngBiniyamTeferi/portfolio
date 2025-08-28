@@ -1,0 +1,23 @@
+// list colors
+
+$dropdownListDark: rgb(22, 22, 22);
+$dropdownListLight: rgb(202, 202, 202);
+$dropdownLabelLight: rgb(22, 22, 22);
+$dropdownLabelDark: rgb(202, 202, 202);
+
+
+$dark-bg: #121212;
+$dark-color: #ffffff;
+
+$light-bg: #ffffff;
+$light-color: #000000;
+
+[data-theme="dark"] {
+    --bg: #{$dark-bg};
+    --text: #{$dark-color};
+}
+
+[data-theme="light"] {
+    --bg: #{$light-bg};
+    --text: #{$light-color};
+}

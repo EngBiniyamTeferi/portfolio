@@ -1,0 +1,11 @@
+Hi, I’m Biniyam Teferi, a 
+            passionate Software Engineer
+            and Logo Designer
+            with over 3 years of experience in creating digital solutions.  
+            I specialize in React, Node.js, MongoDB
+            and modern web technologies to build functional, user-friendly applications.
+
+            Beyond coding, I design impactful brand identities with Adobe 
+            Illustrator, Photoshop, and After Effects. My goal is to blend 
+             creativity with technology  
+            to deliver solutions that not only work, but inspire.

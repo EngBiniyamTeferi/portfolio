@@ -1,8 +1,10 @@
 import { useState } from "react"
 import Logo from "../../asset/images/logo.png"
-import Global from "../../styles/global.scss"
+// import "./navbar.scss"
+import "../../styles/_global.scss"
 export default function NavBar() {
     const [dark, setDark] = useState(false);
+
 
     return (<>
         <header className="d-flex align-items-center justify-content-center position-fixed top-0 start-0 w-100" style={{ height: "7%", zIndex: "2" }}>
@@ -19,18 +21,21 @@ export default function NavBar() {
                     </a>
 
                     <div class="dropdown-menu">
-                        <li class="dropdown-item" style={{ color: Global.header }}><a href="">Home</a></li>
-                        <li class="dropdown-item"><a href="">About Me</a></li>
-                        <li class="dropdown-item"><a href="">Projects</a></li>
-                        <li class="dropdown-item"><a href="">Skills</a></li>
-                        <li class="dropdown-item"><a href="">Experience</a></li>
-                        <li class="dropdown-item"><a href="">Blogs</a></li>
-                        <li class="dropdown-item"><a href="">Contact</a></li>
-                        <button class="dropdown-item"
+                        <li className="dropdown-item home" style={{
+                            background: `${dark ?
+                                '$dropdownListDark' : '$dropdownListLight'}`
+                        }}><a href="#home">Home</a></li>
+                        <li className="dropdown-item"><a href="#about">About Me</a></li>
+                        <li className="dropdown-item"><a href="#projects">Projects</a></li>
+                        <li className="dropdown-item"><a href="#skills">Skills</a></li>
+                        <li className="dropdown-item"><a href="#experience">Experience</a></li>
+                        <li className="dropdown-item"><a href="#blogs">Blogs</a></li>
+                        <li className="dropdown-item"><a href="#contact">Contact</a></li>
+                        <button className="dropdown-item"
                             onClick={() => setDark(!dark)}
                             style={{}}>{dark ?
                                 <i className="bi bi-brightness-high-fill"><span>Light</span></i> :
-                                <i class="bi bi-moon-fill"></i>}</button>
+                                <i class="bi bi-moon-fill"><span>Dark</span></i>}</button>
 
                     </div>
                 </nav>
